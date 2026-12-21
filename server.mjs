@@ -1,7 +1,7 @@
 import { createServer } from 'node:http';
 import { randomBytes, randomUUID } from 'node:crypto';
 import { WebSocket, WebSocketServer } from 'ws';
-import { MAP_LAYOUT_LIST } from '../map-layouts.js';
+import { MAP_LAYOUT_LIST } from './map-layouts.js';
 
 const PORT = Number(process.env.PORT) || 8080;
 const ALLOWED_ORIGINS = new Set((process.env.ALLOWED_ORIGINS || '').split(',').map(value => value.trim()).filter(Boolean));
